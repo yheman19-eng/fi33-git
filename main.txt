@@ -9,3 +9,6 @@ print(a)
 b = 20*5
 print(b)
 Tesfaledet Yemane
+
+yemane kifle
+Truwork Teketeye
