@@ -1,8 +1,11 @@
 print("Hello Word!!!")
 
-a = 10+5
+
+
+
 
 print(a)
 
 b = 20*5
 print(b)
+Tesfaledet Yemane
